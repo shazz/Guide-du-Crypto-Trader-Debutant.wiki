@@ -3,7 +3,7 @@
 # C
 # D
 
-## Dump
+### Dump
 
 Revente brutale d'une masse importante d'une crypto-monnaie (en général suivant un Pump) provoquant la peur et la revente en cascade et donc le chute du cours.
 
@@ -13,7 +13,7 @@ Revente brutale d'une masse importante d'une crypto-monnaie (en général suivan
 # H
 # I
 
-## ICO (Initial Coin Offering)
+### ICO (Initial Coin Offering)
 
 Sorte de crowd funding/financement participe d'une nouvelle sociéte dans l'espace des crypto-monnaies (Un peu comme une IPO alternative, sans le support des banques). Concrètement, un pourcentage de la société est vendu aux premiers investisseurs en échange d’une crypto-monnaie. (https://fr.quora.com/Quest-ce-quune-ICO)
 
@@ -25,7 +25,7 @@ Sorte de crowd funding/financement participe d'une nouvelle sociéte dans l'espa
 # O
 # P
 
-## Pump
+### Pump
 
 Achat d'une masse importante d'une crypto-monnaie afin de "gonfler" le cours par effet de buzz et qui se solde par une revente aussi brutale (un Dump) une fois l'objectif de cours atteint provoquant la rechute.
 
@@ -33,7 +33,7 @@ Achat d'une masse importante d'une crypto-monnaie afin de "gonfler" le cours par
 # R
 # S
 
-## Segwit (Segregated Witness)
+### Segwit (Segregated Witness)
 
 Nom utilisé pour identifier la mise en place effective d'un Fork qui va impliquer la séparation en deux les singatures des transactions (pré et post SegWit).
 
