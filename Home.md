@@ -1,1 +1,11 @@
-Welcome to the Guide-du-Crypto-Trader-Debutant wiki!
+Bienvenue dans ce guide du Crypto Trader débutant !
+
+A partir d'ici vous trouverez:
+
+* Crypto-monnaie ? Késako ?
+* Le nécessaire
+* Acheter ? Vendre ?
+
+* Glossaire
+
+
