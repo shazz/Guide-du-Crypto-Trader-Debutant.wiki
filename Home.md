@@ -6,6 +6,6 @@ A partir d'ici vous trouverez:
 * Le nécessaire
 * Acheter ? Vendre ?
 
-* Glossaire
+* [Glossaire](https://github.com/shazz/Guide-du-Crypto-Trader-Debutant/wiki/Glossaire)
 
 
