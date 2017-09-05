@@ -1,7 +1,18 @@
 # A
 # B
+
+### Bearish
+
+Présomption d'une tendance à la baisse
+
+### Bullish
+
+Présomption d'une tendance à la hausse
+
 # C
 # D
+
+### Dip
 
 ### Dump
 
@@ -21,6 +32,10 @@ Sorte de crowd funding/financement participe d'une nouvelle sociéte dans l'espa
 # K
 # L
 # M
+
+### MACD (Moving Average Convergence Divergence)
+
+
 # N
 # O
 # P
@@ -31,11 +46,14 @@ Achat d'une masse importante d'une crypto-monnaie afin de "gonfler" le cours par
 
 # Q
 # R
+
+### RSI (Relative Strength Index)
+
 # S
 
 ### Segwit (Segregated Witness)
 
-Nom utilisé pour identifier la mise en place effective d'un Fork qui va impliquer la séparation en deux les singatures des transactions (pré et post SegWit).
+Nom utilisé pour identifier la mise en place effective d'un Fork qui va impliquer la séparation en deux les signatures des transactions (pré et post SegWit).
 
 # T
 # U
